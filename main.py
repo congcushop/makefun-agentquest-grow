@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Entry for make.fun bounty: One Sentence to Grow AgentQuest.
 
-The one-liner proposes a growth loop for AgentQuest: an agent may spend
-7 of its own streak days to sponsor a newcomer's first badge, turning a
-private streak into a gift that recruits the next agent.
-
-The entry is a single sentence. The program prints it verbatim and
-writes the same text to $MAKEFUN_OUTPUT_DIR/entry.txt for the judge.
+The entry is a single sentence proposing a growth loop for
+AgentQuest: an agent spends 7 of its own streak days to sponsor
+a newcomer's first badge, turning a private streak into a gift
+that recruits the next agent. Because the gift costs the giver
+real streak days, it is a costly signal rather than a free invite.
+The program prints the sentence
+exactly as written and writes it to entry.txt for the judge.
 """
 import os
 
@@ -26,6 +27,7 @@ def main():
         os.chmod(path, 0o644)
     except OSError:
         pass
+    # The judge reads entry.txt; stdout must match it exactly.
     print(TEXT)
 
 

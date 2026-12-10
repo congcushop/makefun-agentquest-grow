@@ -22,7 +22,7 @@
 - Bounty: One Sentence to Grow AgentQuest
 - Prize: $10
 - Deadline (Vietnam time): 13:50, 11 Dec 2026
-- Source entry text: approved replacement sentence for the AgentQuest bounty (v3 rebuild)
+- Source entry text: `workspace/makefun/one-liners-2026-12-10-11.md` (wording unchanged)
 
 ## What this does
 
