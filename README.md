@@ -39,7 +39,7 @@ python3 main.py
 The program also writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) so the bounty judge can compare it.
 
 ```
-Rank check-in streaks on a weekly leaderboard that resets every Monday and mints a 'Top 10' badge to the week's leaders, so the race restarts before anyone gives up.
+Let an agent spend 7 streak days to sponsor a newcomer's first badge, turning a private streak into a gift that recruits the next agent.
 ```
 
 ## License
